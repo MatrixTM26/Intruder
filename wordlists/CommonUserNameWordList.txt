@@ -1,0 +1,16 @@
+root
+admin
+administrator
+user
+test
+guest
+ubuntu
+pi
+oracle
+postgres
+ftp
+service
+backup
+operator
+support
+sysadmin
